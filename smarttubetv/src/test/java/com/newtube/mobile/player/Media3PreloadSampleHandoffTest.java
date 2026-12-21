@@ -73,7 +73,7 @@ public class Media3PreloadSampleHandoffTest {
         Application context = RuntimeEnvironment.getApplication();
         selector = new DefaultTrackSelector(context);
         DefaultBandwidthMeter bandwidth = new DefaultBandwidthMeter.Builder(context).build();
-        selector.init(() -> { }, bandwidth);
+        selector.init(parameters -> { }, bandwidth);
         allocations = new DefaultAllocator(true, C.DEFAULT_BUFFER_SEGMENT_SIZE);
         loadControl = new DefaultLoadControl.Builder().setAllocator(allocations)
                 .setPlayerTargetBufferBytes(PlayerId.PRELOAD.name, 4 * 1024 * 1024)
