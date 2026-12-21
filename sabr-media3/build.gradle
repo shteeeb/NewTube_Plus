@@ -23,7 +23,7 @@ android {
 dependencies {
     implementation 'androidx.annotation:annotation:' + annotationXVersion
     api 'androidx.media3:media3-exoplayer:' + media3Version
-    implementation 'com.google.protobuf:protobuf-javalite:3.22.3'
+    implementation 'com.google.protobuf:protobuf-javalite:4.37.1'
     testImplementation 'junit:junit:' + junitVersion
     testImplementation 'org.robolectric:robolectric:' + robolectricVersion
     testImplementation 'androidx.media3:media3-exoplayer-dash:' + media3Version
@@ -31,7 +31,7 @@ dependencies {
 
 // Same pinned compiler as the isolated proof. Generated classes are build artifacts only.
 configurations { sabrProtoc }
-dependencies { sabrProtoc 'com.google.protobuf:protoc:3.22.3:linux-x86_64@exe' }
+dependencies { sabrProtoc 'com.google.protobuf:protoc:4.37.1:linux-x86_64@exe' }
 def protoRoot = file('src/main/proto')
 def generatedJava = layout.buildDirectory.dir('generated/sabr/java')
 abstract class GenerateSabrProto extends Exec {

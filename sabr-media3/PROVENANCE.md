@@ -11,7 +11,7 @@ tag, commit `ccb01fc4ad6e573eec7c23bb0b590fa51947727d`, subtree
 `exoplayer-amzn-2.10.6/library/sabr/src/main/proto/sabr`. Their Java package is
 changed to `com.newtube.sabr.proto.*`; wire fields are preserved. The two context
 policy schemas were checked against upstream and the same retained tag. Generated
-Java is a build artifact, using pinned protoc/protobuf-javalite 3.22.3.
+Java is a build artifact, using pinned protoc/protobuf-javalite 4.37.1.
 
 The four `ump` Java classes adapt that tag's
 `library/sabr/src/main/java/com/google/android/exoplayer2/source/sabr/parser/ump`.
