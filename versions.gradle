@@ -33,9 +33,8 @@ project.ext {
     dnsjavaVersion = '3.7.1'
     conscryptVersion = '2.10.0'
 
-    // The WebP extension is built for one Glide version: its last three numbers are Glide's.
+    // The WebP extension stays on constants.gradle's version: 2.8.x needs core library desugaring.
     glideVersion = '5.0.10'
-    webpDecoderVersion = '2.8.5.0.10'
 
     mockitoVersion = '5.25.0'
     robolectricVersion = '4.18.1'
