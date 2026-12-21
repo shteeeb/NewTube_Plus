@@ -399,7 +399,7 @@ dependencies {
     // transitive androidx/appcompat that could clash with the project's pinned versions.
     // Replaces the TV path of fetching the QR image from api.qrserver.com via Glide.
     // Harmless for the TV flavors, which never reference it.
-    implementation 'com.google.zxing:core:3.5.4'
+    implementation 'com.google.zxing:core:3.6.0'
 
     implementation 'com.github.bumptech.glide:glide:' + glideVersion
     implementation 'com.github.bumptech.glide:annotations:' + glideVersion
@@ -423,7 +423,7 @@ dependencies {
     // Play Services provider it declares, which the app never loaded.
     stmobileImplementation 'org.chromium.net:cronet-api:' + cronetApiVersion
     // Compile-time-only annotations the copied CronetDataSource carries (media3 does the same).
-    stmobileCompileOnly 'com.google.errorprone:error_prone_annotations:2.48.0'
+    stmobileCompileOnly 'com.google.errorprone:error_prone_annotations:2.54.0'
     stmobileCompileOnly 'org.checkerframework:checker-qual:3.43.0'
     stmobileImplementation dependencies.project(':doubletapplayerview-media3')
     stmobileImplementation dependencies.project(':sabr-media3')
