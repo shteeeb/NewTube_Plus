@@ -22,6 +22,10 @@ project.ext {
     workVersion = '2.12.0'
     webkitVersion = '1.18.0'
 
+    // The app reads media3's private fields and subclasses its internals. After a change here, run the
+    // unit tests (LiveDashManifestReflectionTest) and check playback, live rewind and captions on a phone.
+    media3Version = '1.11.1'
+
     okhttpVersion = '5.5.1'
     okhttpBrotliVersion = '5.5.1'
     gsonVersion = '2.15.0'

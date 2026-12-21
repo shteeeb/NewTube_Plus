@@ -335,7 +335,8 @@ public class Media3PlayerInitializer {
                 // (replaces the legacy BlacklistMediaCodecSelector's job for the common cases).
                 .setEnableDecoderFallback(true);
 
-        // Media3 1.10.1 leaves both parts of deadline-based playback scheduling disabled. The
+        // Media3 1.11 turns on deadline-based playback scheduling by default; the app keeps it off,
+        // as it was with 1.10.1, so both parts are set explicitly here. The
         // renderer flag supplies video deadlines on async decoders (the default on API 31+);
         // the player flag consumes those deadlines instead of polling at a fixed interval.
         // Keep this a same-build CPU/drop-frame experiment until measured across the Pixel flows.

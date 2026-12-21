@@ -17,7 +17,7 @@ import androidx.media3.extractor.text.DefaultSubtitleParserFactory;
 import androidx.media3.extractor.text.SubtitleExtractor;
 
 /**
- * Version-pinned Media3 1.10.1 bridge to its package-private lazy sidecar factory. No replacement of
+ * Version-pinned Media3 1.11.1 bridge to its package-private lazy sidecar factory. No replacement of
  * Media3 classes. Keep this tiny adapter compile-/device-tested on upgrades: eagerly preparing a
  * regular ProgressiveMediaSource for every translated caption would damage SABR startup latency.
  */

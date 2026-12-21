@@ -1,7 +1,7 @@
 # Optional Media3 SABR VOD source
 
 This is an experimental production library, not the older debug delivery proof.
-NewTube's preference defaults off. It uses stock Media3 1.10.1; it does not restore
+NewTube's preference defaults off. It uses stock Media3 1.11.1; it does not restore
 the vendored ExoPlayer fork or introduce a different decoder/client.
 
 ## Retained protocol definitions
@@ -36,7 +36,7 @@ call timeout and no byte-cache reuse for stateful POST responses.
 
 `androidx.media3.exoplayer.source.SabrSubtitleSourceFactory` adapts the subtitle
 branch of AndroidX Media3's Apache-2.0-licensed `DefaultMediaSourceFactory` at
-**1.10.1**. It is in Media3's package solely to access the package-private
+**1.10.1** (built against 1.11.1 now). It is in Media3's package solely to access the package-private
 `ProgressiveMediaSource.Factory.enableLazyLoadingWithSingleTrack` method. It
 does not replace an AndroidX class. Caption loading uses the stock subtitle
 extractor/parser and is lazy until selected. Recompile and run the real-device

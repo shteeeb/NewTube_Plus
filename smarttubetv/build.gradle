@@ -410,7 +410,7 @@ dependencies {
 
     // NEWTUBE(media3): the player engine is androidx.media3 (modern ExoPlayer); the vendored
     // exoplayer-amzn-2.10.6 fork was deleted in the phone-only port (the shared
-    // FormatItem/MediaTrack DTO layer is engine-neutral now). 1.10.1 needs compileSdk 35+
+    // FormatItem/MediaTrack DTO layer is engine-neutral now). 1.10+ needs compileSdk 35+
     // (we build against 37) and AGP 8.1+. Keep in sync with doubletapplayerview-media3.
     stmobileImplementation 'androidx.media3:media3-exoplayer:' + media3Version
     stmobileImplementation 'androidx.media3:media3-exoplayer-dash:' + media3Version
